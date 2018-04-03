@@ -29,4 +29,5 @@ Tuy rau sam có chứa nhiều các vitamin và khoáng chất, đặc biệt l�
 
 Ăn quá nhiều rau răm có thể dẫn đến tình trạng thiếu máu, trong khi đó phụ nữ mang thai lại là đối tượng rất dễ bị thiếu máu. Vì vậy, bà bầu nên hạn chế ăn rau răm, đặc biệt là trong 3 tháng đầu của thai kỳ. Ngoài ra, bà bầu ăn nhiều loại rau này còn có thể khiến tử cung bị co thắt, dẫn đến sảy thai.
 [Phụ nữ mang thai không nên ăn gì](https://technicallysweatyenthusiast.tumblr.com/post/172552728596/ph%E1%BB%A5-n%E1%BB%AF-3-th%C3%A1ng-%C4%91%E1%BA%A7u-n%C3%AAn-%C4%83n-hoa-qu%E1%BA%A3-g%C3%AC)? Trên đây là những câu hỏi để giải đáp thắc mắc của chị em, để bảo vệ thai nhi, tránh tình trạng sinh non, dị tật bẩm sinh ở con. Nếu ăn thường xuyên, bạn sẽ phải gánh chịu hậu quả vô cùng nặng nề. Chúng tôi chúc bạn luôn mạnh khỏe, vượt cạn thành công.
+
 XEM ĐẦY ĐỦ: [http://suckhoedinhduong.net/mang-thai-nen-an-gi.html](http://suckhoedinhduong.net/mang-thai-nen-an-gi.html)
