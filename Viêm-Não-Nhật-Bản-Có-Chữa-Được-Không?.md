@@ -19,4 +19,5 @@ Thực tế cho thấy, phòng bệnh hơn điều trị bệnh. Đối với vi
 - Hãy đưa trẻ tới ngay cơ sở y tế để tiêm phòng vắc xin viêm não Nhật Bản. Liệu trình tiêm phòng đầy đủ cần 3 liều: 2 mũi cách nhau 1,2 năm; mũi thứ 3 nhắc lại sau 1 năm.
 
 - Vệ sinh môi trường sống, nhà ở, vườn sạch sẽ, thoáng mát. Khi ngủ các bậc phụ huynh buông màn đầy đủ để tránh muỗi.
+
 Bệnh viêm não Nhật Bản là cơn ác mộng của nhiều người, đặc biệt đối với trẻ nhỏ và người cao tuổi. Bệnh rất dễ lấy truyền nên mỗi người cần chủ động biện pháp phòng chống hiệu quả. Chúng tôi kính chúc toàn bộ độc giả mạnh khỏe, đối với những người bệnh sẽ luôn lạc quan và nhanh chóng lành bệnh nhé
