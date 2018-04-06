@@ -1,4 +1,4 @@
-Nôn ra máu ở bà bầu có sao không? Đó là điều lo sợ của nhiều người phụ nữ khi có triệu chứng này. Để trả lời câu hỏi này, chúng ta cần xem xét tình hình sức khỏe của mỗi người mới có thể khẳng định được, đôi khi đó chỉ là hiện tượng bình thường nhưng cũng có thể là một dấu hiệu cảnh báo của cơ thể thậm chí nguy cơ sảy thai cao.
+[Nôn ra máu ở bà bầu có sao không](https://github.com/congoc/suckhoedinhduong/wiki/N%C3%B4n-Ra-M%C3%A1u-%E1%BB%9E-B%C3%A0-B%E1%BA%A7u-C%C3%B3-Sao-Kh%C3%B4ng%3F)? Đó là điều lo sợ của nhiều người phụ nữ khi có triệu chứng này. Để trả lời câu hỏi này, chúng ta cần xem xét tình hình sức khỏe của mỗi người mới có thể khẳng định được, đôi khi đó chỉ là hiện tượng bình thường nhưng cũng có thể là một dấu hiệu cảnh báo của cơ thể thậm chí nguy cơ sảy thai cao.
 Để các chị yên tâm hơn, chúng ta cùng đi nghiên cứu chi tiết hơn ngay sau đây nhé!
 ## Nguyên nhân gây ra nghén ở mẹ bầu
 
