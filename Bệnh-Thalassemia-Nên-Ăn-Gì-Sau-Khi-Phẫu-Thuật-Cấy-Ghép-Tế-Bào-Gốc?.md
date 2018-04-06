@@ -1,10 +1,12 @@
-Sau khi phẫu thuật bệnh nhân bệnh thalassemia nên ăn gì để nhanh chóng hồi sức là thắc mắc của nhiều người bởi chế độ dinh dưỡng đóng vai trò quan trọng đối với sức khỏe. Ngay sau đây, chúng tôi sẽ giới thiệu một số món ăn rất tốt, hạn chế những di chứng nguy hiểm sau khi trải qua cuộc phẫu thuật lớn.
+Sau khi phẫu thuật bệnh nhân [BỆNH THALASSEMIA](https://github.com/congoc/suckhoedinhduong/wiki/B%E1%BB%87nh-Thalassemia-N%C3%AAn-%C4%82n-G%C3%AC-Sau-Khi-Ph%E1%BA%ABu-Thu%E1%BA%ADt-C%E1%BA%A5y-Gh%C3%A9p-T%E1%BA%BF-B%C3%A0o-G%E1%BB%91c%3F/_edit) để nhanh chóng hồi sức là thắc mắc của nhiều người bởi chế độ dinh dưỡng đóng vai trò quan trọng đối với sức khỏe. Ngay sau đây, chúng tôi sẽ giới thiệu một số món ăn rất tốt, hạn chế những di chứng nguy hiểm sau khi trải qua cuộc phẫu thuật lớn.
 ## Bệnh Thalassemia và chế độ dinh dưỡng
 
 ![Bệnh Thalassemia nên ăn gì](http://221.132.38.109/nvdata/uploads/Image/2017/11/07/354928_20171107160520.jpg)
 
 Là một dạng bệnh lý phát sinh do tình trạng thiếu máu trong cơ thể, do vậy chế độ dinh dưỡng cho bệnh nhân thalassemia cũng cần hướng đến việc chọn lựa thực phẩm để bổ sung, giúp tăng cường sản sinh hồng cầu tạo máu để nuôi cơ thể. Tùy theo thể bệnh thalassemia mà người bệnh đang có, mà chế độ dinh dưỡng cũng sẽ được tư vấn cho phù hợp. Ở thể nhẹ, bệnh nhân chỉ cần bổ sung thực phẩm hỗ trợ để tăng cường sản xuất máu nhưng ở thể nặng, bệnh nhân còn cần được áp dụng hình thức điều trị truyền máu và thải sắt liên tục.
 Chế độ dinh dưỡng cho bệnh nhân thalassemia cần phải đảm bảo giàu dinh dưỡng, cân bằng để bổ sung cho việc tạo hồng cầu và tăng sức đề kháng. Bữa ăn cần đảm bảo nguyên tắc: cân đối dinh dưỡng, đủ chất, ít sắt và nhiều canxi.
+
+**XEM NGAY:[BỆNH THALASSEMIA CÓ CHỮA ĐƯỢC KHÔNG](https://suckhoedinhduong.quora.com/B%E1%BB%87nh-Thalassemia-C%C3%B3-Ch%E1%BB%AFa-%C4%90%C6%B0%E1%BB%A3c-Kh%C3%B4ng)
 
 Người bị bệnh thalassemia có thể ăn như sau:
 
