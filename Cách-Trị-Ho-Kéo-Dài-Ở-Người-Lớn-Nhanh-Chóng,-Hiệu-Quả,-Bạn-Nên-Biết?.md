@@ -25,6 +25,8 @@ Nếu cảm thấy trứng gà sống khó uống thì bạn có thể thử áp
 Loại hoa này còn có tên gọi khác là tỏi rừng – có tính vị, vị ngọt, tính hơi hàn, có tác dụng nhuận phế, chỉ khái, thanh tâm. Nhiều sách về thuốc quý đã ghi nhận công dụng của bách hợp trong việc chữa trị lao phổi, ho khan hoặc ho đờm quánh, ho ra máu, viêm phế quản, sốt, …
 Cách thực hiện: Chuẩn bị: 10g hoa bách hợp, 30g đậu phộng, đường phèn. Đem các nguyên liệu sắc với nước uống mỗi ngày. Khoảng 3-5 ngày sẽ trị khỏi ho khan.
 
+**>>>XEM NGAY: [Nên Làm Gì Khi Ho Kéo Dài Không Khỏi](https://technicallysweatyenthusiast.tumblr.com/post/172678556346/n%C3%AAn-l%C3%A0m-g%C3%AC-khi-ho-k%C3%A9o-d%C3%A0i-kh%C3%B4ng-kh%E1%BB%8Fi)**
+
 Với các cách trị ho kéo dài trên đây, bạn hoàn toàn có thể thực hiện ngay tại nhà mà không cần tốn nhiều thời gian và công sức. Tuy nhiên để thuốc phát huy hiệu quả bạn cần kết hợp với một chế độ ăn uống, nghỉ ngơi, giữ ấm cho cơ thể một cách hợp lí.
 
 _Trên đây là tổng hợp các cách trị ho kéo dài ở người lớn. Áp dụng những phương pháp này, bạn sẽ kìm hãm được cơn ho, hỗ trợ chữa bệnh, phục hồi sức khỏe nhanh chóng. Chúng tôi xin chúc các bạn nhanh chóng khỏe mạnh, nhanh trở lại cuộc sống bình thường. Nếu cảm thấy bài viết hữu ích với mọi người, bạn đừng ngại ngần ấn nút share để chia sẻ với mọi người nhé_
