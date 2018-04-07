@@ -1,4 +1,5 @@
 Cách trị ho kéo dài ở người lớn nhanh như thế nào? Cơn ho dai dẳng làm phiền bạn, bạn muốn đánh bay chúng để có thể thoải mái giao tiếp với mọi người. Ngoài sử dụng thuốc, bằng các phương pháp tự nhiên, dân gian bạn cũng có thể làm được điều đó. Ngay sau đây, chúng ta cùng tìm hiểu để bảo vệ sức khỏe bản thân nhé!
+
 **Củ cải trắng**
 
 ![Cách trị ho kéo dài ở người lớn](http://phunongseeds.com/wp-content/uploads/2017/10/c%E1%BB%A7-c%E1%BA%A3i-tr%E1%BA%AFng.jpg)
@@ -13,9 +14,10 @@ Với cách này bạn chỉ cần chuẩn bị 2 nguyên liệu là chuối và
 Quất hay còn gọi là tắc là loại quả có tính ấm, tác dụng làm long đờm, trị ho, chữa các bệnh về đường tiêu hóa và hô hấp,… Đường phèn có tính bình, dùng khi đau đầu, chóng mặt, ho khan ít đờm, đau họng và thanh nhiệt cho cơ thể đặc biệt vào mùa hè. Đây là một trong cách trị ho kéo dài khá đơn giản và hiệu quả.
 
 Cách thực hiện: rửa sạch các nguyên liệu với nước rồi cho hỗn hợp quất, đường phèn vào một chén nhỏ đem hấp cách thủy. Sau khi chin ta đem hỗn hợp nghiền nát, lọc cặn lấy nước uống mỗi ngày.
+
 **Trứng gà**
 
-[Trị ho kéo dài ở người lớn](http://giadinh.vcmedia.vn/2017/photo-0-1488158097726.jpg)
+![Cách Trị Ho Ở Người Lớn](http://media.phunutoday.vn/files/vando/2018/03/31/trungga_1-1705.jpg)
 
 Với trứng gà, có hai cách áp dụng để trị ho kéo dài. Cách thứ nhất , một quả trứng gà khuấy đều, cho thêm chút đường trắng và nước gừng tươi, dùng nửa cốc nước sôi để pha rồi uống; 2-3 lần sẽ khỏi.
 Nếu cảm thấy trứng gà sống khó uống thì bạn có thể thử áp dụng cách làm trứng gà hấp cách thủy sau đây. Đập 1 quả trứng gà tươi vào trong bát, cho thêm 1 thìa dầu ăn, một chút đường trắng rồi hấp cách thuỷ cho chin. Ăn trước khi đi ngủ, khi còn nóng từ 5 – 6 lần sẽ cảm thấy hiệu quả rõ rệt.
